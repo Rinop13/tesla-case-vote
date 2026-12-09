@@ -1,0 +1,8 @@
+/* Classroom poll, paired with the navy Tesla case slide. */
+:root{--ink:#edf5fc;--muted:#b5c5d4;--bg:#091728;--line:#3c5366;--surface:#10263a;--accent:#77e8d6;--bar:#274257;--font:'Segoe UI',Arial,sans-serif}
+*{box-sizing:border-box}[hidden]{display:none!important}html,body{overflow-x:clip}body{margin:0;color:var(--ink);background:var(--bg);font:18px/1.5 var(--font)}
+main{max-width:720px;margin:auto;padding:clamp(18px,5vw,56px)}header{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:var(--muted);font-size:15px;border-bottom:1px solid var(--line);padding-bottom:18px}
+h1{font-size:clamp(40px,7vw,66px);line-height:1.02;letter-spacing:-.04em;overflow-wrap:break-word;margin:48px 0 16px}p{color:var(--muted);margin:0 0 24px}
+fieldset{border:none;padding:0;margin:0}legend{position:absolute;clip-path:inset(50%)}label{padding:13px 16px;display:flex;align-items:center;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:6px;margin:10px 0;cursor:pointer}
+label:has(:checked){border-color:var(--accent)}input{accent-color:var(--accent);width:20px;height:20px}button{margin:14px 0 0;border:0;border-radius:6px;background:var(--accent);color:var(--bg);padding:15px 24px;font:600 18px var(--font);cursor:pointer}button:disabled{opacity:.6}
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px}#status{margin-top:20px}.row{display:flex;justify-content:space-between;gap:12px;margin:18px 0 5px}progress{display:block;width:100%;height:12px;accent-color:var(--accent);background:var(--bar);border:0}progress::-webkit-progress-bar{background:var(--bar)}progress::-webkit-progress-value{background:var(--accent)}
